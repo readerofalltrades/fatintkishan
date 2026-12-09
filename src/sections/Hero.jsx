@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
-import ProgrammingReadme from "../components/ProgrammingReadme";
+import InterestBlocks from "../components/InterestBlocks";
 import "./Hero.css";
 
 const ENGLISH_NAME = "Fatin Tazwar\nKishan.";
@@ -157,7 +157,7 @@ export default function Hero() {
           </div>
 
           <div className="hero-interest">
-            <ProgrammingReadme />
+            <InterestBlocks />
           </div>
         </div>
 

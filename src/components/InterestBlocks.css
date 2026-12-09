@@ -1,0 +1,91 @@
+.interest-blocks {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-width: 0;
+  min-height: 17rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.interest-blocks__panels {
+  display: grid;
+  min-width: 0;
+}
+
+.interest-blocks__panel {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+
+.interest-blocks__panel[aria-hidden="true"] {
+  visibility: hidden;
+}
+
+/* The shared frame now supplies the README's outer border and height. */
+.interest-blocks .programming-readme {
+  min-height: 0;
+  border: 0;
+}
+
+.interest-blocks__placeholder {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+}
+
+.interest-blocks__placeholder header {
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  letter-spacing: 0.08em;
+}
+
+.interest-blocks__placeholder > div {
+  padding: 1.25rem;
+}
+
+.interest-blocks__placeholder h2 {
+  margin-bottom: 0.5rem;
+  color: var(--heading);
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  font-weight: 400;
+}
+
+.interest-blocks__controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.interest-blocks__controls button {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--yellow);
+  cursor: pointer;
+}
+
+.interest-blocks__controls button:hover {
+  border-color: var(--yellow);
+}
+
+.interest-blocks__controls button:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 2px;
+}
+
+.interest-blocks__status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
