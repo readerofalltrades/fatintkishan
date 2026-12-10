@@ -14,6 +14,16 @@ import AboutPage from "./pages/About";
 import ProjectsPage from "./pages/Projects";
 import BlogPage from "./pages/Blog";
 import BlogPostPage from "./pages/BlogPost";
+import "./styles/homepage-bands.css";
+
+function SectionBand({ children }) {
+  return (
+    <div className="homepage-band">
+      <p className="homepage-band__label">{children}</p>
+    </div>
+  );
+}
+
 function HomePage() {
   return (
     <>
@@ -24,12 +34,15 @@ function HomePage() {
       <FadeIn delay={0.05}>
         <Projects />
       </FadeIn>
+      <SectionBand>03 / What I work with</SectionBand>
       <FadeIn delay={0.05}>
         <Skills />
       </FadeIn>
+      <SectionBand>04 / My random ramblings</SectionBand>
       <FadeIn delay={0.05}>
         <BlogTeaser />
       </FadeIn>
+      <SectionBand>05 / Where you can find me</SectionBand>
       <FadeIn delay={0.05}>
         <Contact />
       </FadeIn>

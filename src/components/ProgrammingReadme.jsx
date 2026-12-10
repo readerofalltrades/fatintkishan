@@ -1,7 +1,5 @@
-import projects from "../data/projects";
+import wipProjects from "../data/wipProjects";
 import "./ProgrammingReadme.css";
-
-const selectedProjects = projects.filter(({ featured }) => featured);
 
 export default function ProgrammingReadme() {
   return (
@@ -9,19 +7,29 @@ export default function ProgrammingReadme() {
       className="programming-readme"
       aria-labelledby="programming-readme-heading"
     >
-      <header className="programming-readme__filename">README.md</header>
+      <header className="programming-readme__filename">work-in-progress.md</header>
 
-      <div className="programming-readme__content">
-        <h2 id="programming-readme-heading">
-          <span aria-hidden="true"># </span>
-          Selected builds
+      <div className="programming-readme__body">
+        <h2
+          id="programming-readme-heading"
+          className="programming-readme__heading"
+        >
+          <span aria-hidden="true">#</span> Selected builds
         </h2>
 
         <ul className="programming-readme__list" role="list">
-          {selectedProjects.map(({ slug, title }) => (
-            <li key={slug}>
-              <span aria-hidden="true">-</span>
-              <span>{title}</span>
+          {wipProjects.map(({ slug, title, readmeSummary}) => (
+            <li key={slug} className="programming-readme__entry">
+              <span className="programming-readme__dash" aria-hidden="true">
+                -
+              </span>
+
+              <div>
+                <h3 className="programming-readme__title">{title}</h3>
+                <p className="programming-readme__summary">
+                  {readmeSummary}
+                </p>
+              </div>
             </li>
           ))}
         </ul>

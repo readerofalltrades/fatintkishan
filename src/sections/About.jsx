@@ -1,13 +1,27 @@
 import "./About.css";
 
-function About() {
+export default function About() {
   return (
-    <section className="about-snapshot">
+    <section
+      id="about"
+      className="about-snapshot"
+      aria-labelledby="about-heading"
+    >
       <div className="about-wrapper">
-        {/* About image will be done in v4.0*/}
-        {/* <div className="about-image-placeholder" aria-hidden="true" />*/}
+        <picture className="about-portrait">
+          <img
+            src="/hero-image_straight-forward.webp"
+            alt="Fatin Tazwar Kishan"
+            loading="lazy"
+            decoding="async"
+          />
+        </picture>
+
         <div className="about-content">
-          <h2 className="section-label">About</h2>
+          <h2 id="about-heading" className="section-label">
+            About
+          </h2>
+
           <p className="about-body">
             I’m Fatin Tazwar Kishan, a Computer Science and Engineering student
             at BRAC University. I learn by building, usually starting from
@@ -16,10 +30,12 @@ function About() {
             enough to build them myself rather than waiting on the idea to take
             shape elsewhere.
           </p>
+
           <div className="about-actions">
             <a href="/about" className="btn btn-primary">
               Read more
             </a>
+
             <a
               href="/resume.pdf"
               target="_blank"
@@ -31,8 +47,10 @@ function About() {
           </div>
         </div>
       </div>
+
+      <footer className="about-index">
+        <span>02 / Things I've built</span>
+      </footer>
     </section>
   );
 }
-
-export default About;

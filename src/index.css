@@ -137,3 +137,18 @@ img {
     display: none;
   }
 }
+
+/* Stop full-width homepage section borders at the inner notebook rules. */
+@media (width > 1600px) {
+  main :is(.hero, .projects-snapshot, .skills-snapshot, .blog-teaser, .contact) {
+    --rail-inset: calc(7.5% + 3.5rem);
+    border-image-source: linear-gradient(
+      to right,
+      transparent var(--rail-inset),
+      var(--border) var(--rail-inset),
+      var(--border) calc(100% - var(--rail-inset)),
+      transparent calc(100% - var(--rail-inset))
+    );
+    border-image-slice: 1;
+  }
+}

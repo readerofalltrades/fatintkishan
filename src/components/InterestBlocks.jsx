@@ -2,6 +2,8 @@ import { useState } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import ProgrammingReadme from "./ProgrammingReadme";
 import "./InterestBlocks.css";
+import ReadingCatalog from "./ReadingCatalog";
+import GamingSaveFile from "./GamingSaveFile";
 
 const blocks = [
   {
@@ -10,27 +12,11 @@ const blocks = [
   },
   {
     name: "Reading",
-    content: (
-      <section className="interest-blocks__placeholder">
-        <header>Library Catalog</header>
-        <div>
-          <h2>Book title</h2>
-          <p>Author name</p>
-        </div>
-      </section>
-    ),
+    content: <ReadingCatalog />,
   },
   {
     name: "Gaming",
-    content: (
-      <section className="interest-blocks__placeholder">
-        <header>Save File</header>
-        <div>
-          <h2>Slot 01</h2>
-          <p>Game title</p>
-        </div>
-      </section>
-    ),
+    content: <GamingSaveFile />,
   },
 ];
 

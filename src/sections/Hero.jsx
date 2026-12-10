@@ -162,7 +162,7 @@ export default function Hero() {
         </div>
 
         <footer className="hero-index">
-          <span>01 / Introduction</span>
+          <span>01 / A little about me</span>
 
           <a href="#about">
             Scroll to explore

@@ -1,0 +1,71 @@
+.reading-catalog {
+  min-width: 0;
+  color: var(--text);
+}
+
+.reading-catalog__header {
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+}
+
+.reading-catalog__body {
+  padding: 1.25rem;
+}
+
+.reading-catalog__title {
+  margin: 0;
+  color: var(--heading);
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 2.25vw, 2rem);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  overflow-wrap: break-word;
+}
+
+.reading-catalog__author {
+  margin: 0.5rem 0 0;
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  line-height: 1.5;
+}
+
+.reading-catalog__note {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.reading-catalog__note-label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0;
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: var(--text-caption);
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.reading-catalog__note-label::before {
+  width: 2px;
+  height: 0.85em;
+  background: var(--yellow);
+  content: "";
+}
+
+.reading-catalog__note-text {
+  margin: 0.6rem 0 0;
+  color: var(--heading);
+  font-family: var(--font-display);
+  font-size: var(--text-lead);
+  font-style: italic;
+  line-height: 1.45;
+}
